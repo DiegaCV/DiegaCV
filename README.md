@@ -1,4 +1,4 @@
-!Diega Vegasatrio: between business and tech](assets/banner.png)
+![Diega Vegasatrio: between business and tech](assets/banner.png)
 
 ## Diega C. Vegasatrio
 
@@ -10,7 +10,7 @@ I like being the person between the business and the tech team: figuring out wha
 
 ### What I build with
 
-![My Skills](https://skillicons.dev/icons?i=py,java,js,gcp,vscode,c)
+![My Skills](https://skillicons.dev/icons?i=py,java,js,gcp,vscode,c&perline=3)
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
@@ -19,7 +19,7 @@ I like being the person between the business and the tech team: figuring out wha
 
 ![SAP S/4HANA](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=fff)
 ![Oracle NetSuite](https://img.shields.io/badge/Oracle_NetSuite-C74634?style=for-the-badge)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff)](#)
+![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff)(#)
 [![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#)
 
 **AI tools**
