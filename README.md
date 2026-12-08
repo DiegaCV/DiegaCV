@@ -26,6 +26,7 @@ I like being the person between the business and the tech team: figuring out wha
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 [![ChatGPT](https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?logo=openai&logoColor=white)](#)
+![SAP Joule](https://img.shields.io/badge/SAP_Joule-7B48FF?style=for-the-badge&logo=sap&logoColor=white)
 
 ### Selected work
 
