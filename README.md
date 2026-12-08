@@ -2,7 +2,7 @@
 
 ## Diega C. Vegasatrio
 
-MSc Management student at TUM, based in Heilbronn. Before that, 6 years at an e-commerce company in Southeast Asia, moving from key accounts to supply chain, systems and P&L.
+MSc Management student at TUM, based in Heilbronn, Germany. Before that, 6 years at an e-commerce company in Southeast Asia, moving from key accounts to supply chain, systems and P&L.
 
 I like being the person between the business and the tech team: figuring out what's actually broken, then building something people will use.
 
@@ -19,8 +19,8 @@ I like being the person between the business and the tech team: figuring out wha
 
 ![SAP S/4HANA](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=fff)
 ![Oracle NetSuite](https://img.shields.io/badge/Oracle_NetSuite-C74634?style=for-the-badge)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff)(#)
-[![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)](#)
+![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff)
+![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)
 
 **AI tools**
 
